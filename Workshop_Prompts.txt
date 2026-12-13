@@ -1,0 +1,30 @@
+AAEE 2026 | Agentic AI for Engineering Education
+Example prompts to copy into Codex
+
+These are examples from the mass-spring-damper demonstration. Adapt the engineering concept, parameters, and teaching objective to your own course. Generated apps may look different. Review and test all outputs.
+
+1. CREATE AN INTERACTIVE APP
+Create a MATLAB App showing a mass-spring-damper system displaying position, velocity, and acceleration, with sliders for M, C, K, x0, and v0. Name the App MassSpringDamperStep1.
+
+2. IMPROVE THE LEARNING EXPERIENCE
+Improve the app as a teaching tool. When the user changes M, C, or K, make it easy to compare the new system response with the previous response so students can clearly see the effect of changing each parameter. Name the App MassSpringDamperStep3.
+
+3. EXPLORE MODEL LIMITATIONS (OPTIONAL)
+Allow M, C and K to be zero in their respective sliders. Handle these cases safely without crashing the app. Explain any limitations.
+
+Note: M = 0 makes the usual second-order model degenerate; C = 0 and K = 0 are special cases that require appropriate interpretation. This app modification is optional. If it takes too long or fails, continue with the existing app.
+
+4. CREATE A STUDENT WORKSHEET
+Create a Markdown worksheet named MassSpringDamper_Worksheet.md for undergraduate students using our mass-spring-damper app. Include four exploration activities covering M, C, K, and underdamped, critically damped and overdamped responses. Choose parameter values within the app's slider ranges. Include instructions and space for student observations. Put brief expected answers in a separate instructor section. Do not modify the app or use MATLAB tools.
+
+Open the resulting .md file inside MATLAB using the first Open option to see its formatted preview.
+
+5. VERIFY THE ENGINEERING AND DOCUMENT THE FINDINGS
+Review MassSpringDamperStep3.mlapp and MassSpringDamper_Worksheet.md for engineering correctness. Check the governing equation, natural frequency, damping ratio, and the three damping regimes. Verify the worksheet's parameter choices and explanations. Create a concise Markdown report named MassSpringDamper_Verification.md with your findings. Include a table of test cases, results, and any issues found. Distinguish tests actually executed from checks based on code review. Do not modify the app or worksheet.
+
+Open the resulting .md report inside MATLAB using the first Open option. Check the conclusions yourself; a report is not proof that every test was executed.
+
+6. REFLECT ON THE AGENT'S WORKFLOW (OPTIONAL)
+Which MATLAB tools and skills did you actually use? Briefly explain how you verified the results. Distinguish actions performed from actions merely suggested.
+
+Workshop materials: https://github.com/eblancha/AAEE2026_AgenticAI
